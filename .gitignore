@@ -9,3 +9,7 @@ tl.json
 __pycache__/
 node_modules/
 .env*
+
+# video jadi tetap disimpan
+!video/
+!video/*.mp4
