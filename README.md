@@ -2,6 +2,8 @@
 
 Video animasi 3D gaya podcast, 60 detik (1920x1080): Awal dan Fatimah mengobrol di studio "Ngobrol Ilmu" tentang Al-Khawarizmi, Baitul Hikmah, dan kata "algoritma".
 
+Tonton: [video/ngobrol-ilmu.mp4](video/ngobrol-ilmu.mp4)
+
 ## Isi
 
 | Berkas | Fungsi |
