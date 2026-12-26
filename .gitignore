@@ -1,0 +1,11 @@
+# hasil render, audio, model suara, dan paket terpasang
+fr/
+model/
+asr/
+*.wav
+*.mp4
+*.log
+tl.json
+__pycache__/
+node_modules/
+.env*
